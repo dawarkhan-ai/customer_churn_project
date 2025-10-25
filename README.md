@@ -41,15 +41,12 @@ Run: python src/data_preprocessing.py
 Run: python src/model_training.py
 
 4. Run Web Application
-Flask App:
-cd app
-  python app.py
-  Open browser at: http://127.0.0.1:5000/
 
-Streamlit App:
+```
   cd app_streamlit
   streamlit run app.py
-  Browser opens automatically
+```
+Browser opens automatically
 
 ## Live Demo
 Try the interactive Customer Churn Predictor here:
