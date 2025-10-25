@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# VS Code settings
+.vscode/
+
+# MacOS files
+.DS_Store
+
+# Jupyter notebooks checkpoints (agar future me .ipynb use kiya)
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Models (optional: agar large models, but hum chhote model save kar rahe)
+# models/
