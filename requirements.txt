@@ -5,3 +5,5 @@ seaborn
 matplotlib
 joblib
 flask
+xgboost
+imbalanced-learn
